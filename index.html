@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chợ Măng Thít | Văn hóa miền Tây</title>
+
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; }
+
+.serif { font-family: 'Playfair Display', serif; }
+
+.glass {
+  background: rgba(255,255,255,0.75);
+  backdrop-filter: blur(10px);
+}
+
+.card {
+  transition: all .4s ease;
+}
+.card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 25px 40px rgba(0,0,0,.15);
+}
+</style>
+</head>
+
+<body class="bg-stone-50 text-stone-800">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="fixed w-full z-50 glass border-b">
+  <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+    <span class="serif text-2xl text-orange-700">MĂNG THÍT</span>
+    <div class="space-x-6 text-sm font-semibold">
+      <a href="#home" class="hover:text-orange-600">Trang chủ</a>
+      <a href="#about" class="hover:text-orange-600">Giới thiệu</a>
+      <a href="#categories" class="hover:text-orange-600">Chủ đề</a>
+      <a href="#contact" class="hover:text-orange-600">Liên hệ</a>
+      <a href="#map" class="hover:text-orange-600">Bản đồ</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="h-screen flex items-center justify-center text-white relative"
+style="background:url('https://images.unsplash.com/photo-1599708153386-62e24068352b?auto=format&fit=crop&w=1600&q=80') center/cover">
+  
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <div class="relative text-center px-6">
+    <h1 class="serif text-6xl md:text-8xl mb-6">Chợ Măng Thít</h1>
+    <p class="italic text-lg max-w-xl mx-auto">
+      Không gian văn hóa – ẩm thực – đời sống đặc trưng miền Tây sông nước
+    </p>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="py-24 max-w-6xl mx-auto px-6">
+  <div class="grid md:grid-cols-2 gap-14 items-center">
+    <div>
+      <h2 class="serif text-4xl mb-6">Câu chuyện Chợ Măng Thít</h2>
+      <p class="text-gray-600 leading-relaxed">
+        Chợ Măng Thít là trung tâm sinh hoạt lâu đời của người dân Vĩnh Long,
+        gắn liền với ghe xuồng, lò gạch cổ và văn hóa buôn bán miền sông nước.
+      </p>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80"
+    class="rounded-3xl shadow-xl">
+  </div>
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+<section id="categories" class="py-24 bg-gradient-to-b from-stone-100 to-stone-200">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="serif text-4xl text-center mb-16">Chủ đề chính</h2>
+
+    <div class="grid md:grid-cols-3 gap-10">
+
+      <!-- CARD -->
+      <a href="#detail1" class="card bg-white rounded-3xl overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1600320254374-ce2d293c324e?auto=format&fit=crop&w=700&q=80"
+        class="h-56 w-full object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl mb-2">Sinh hoạt chợ quê</h3>
+          <p class="text-sm text-gray-500">
+            Nhịp sống buôn bán bình dị miền Tây
+          </p>
+        </div>
+      </a>
+
+      <a href="#detail2" class="card bg-white rounded-3xl overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?auto=format&fit=crop&w=700&q=80"
+        class="h-56 w-full object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl mb-2">Trái cây miệt vườn</h3>
+          <p class="text-sm text-gray-500">
+            Hương vị tươi ngon theo mùa
+          </p>
+        </div>
+      </a>
+
+      <a href="#detail3" class="card bg-white rounded-3xl overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1604909053177-3c55b7ff82d2?auto=format&fit=crop&w=700&q=80"
+        class="h-56 w-full object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl mb-2">Bánh dân gian</h3>
+          <p class="text-sm text-gray-500">
+            Nét xưa ẩm thực Nam Bộ
+          </p>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= DETAIL ================= -->
+<section id="detail1" class="py-24 max-w-5xl mx-auto px-6">
+  <h2 class="serif text-4xl mb-6">Chi tiết: Sinh hoạt chợ quê</h2>
+  <img src="https://images.unsplash.com/photo-1617191518100-cc8f6c9ed42c?auto=format&fit=crop&w=1000&q=80"
+  class="rounded-3xl mb-6">
+  <p class="text-gray-600 leading-relaxed">
+    Bức ảnh ghi lại khoảnh khắc giao thương trên ghe xuồng,
+    phản ánh rõ nét nét văn hóa chợ nổi và đời sống miền sông nước.
+  </p>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="py-24 bg-stone-900 text-white">
+  <div class="max-w-xl mx-auto px-6">
+    <h2 class="serif text-4xl text-center mb-10">Liên hệ</h2>
+
+    <form class="space-y-4">
+      <input class="w-full p-3 rounded bg-stone-800" placeholder="Họ và tên">
+      <input class="w-full p-3 rounded bg-stone-800" placeholder="Email">
+      <textarea class="w-full p-3 rounded bg-stone-800" placeholder="Nội dung"></textarea>
+      <button class="w-full bg-orange-600 py-3 rounded font-semibold hover:bg-orange-700">
+        Gửi liên hệ
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- ================= MAP ================= -->
+<section id="map" class="py-24 text-center">
+  <h2 class="serif text-4xl mb-8">Bản đồ Chợ Măng Thít</h2>
+  <iframe class="mx-auto rounded-3xl shadow-lg"
+  src="https://www.google.com/maps?q=Chợ%20Măng%20Thít&output=embed"
+  width="90%" height="380"></iframe>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="py-6 text-center text-sm text-gray-500">
+  © 2026 – Website giới thiệu văn hóa Chợ Măng Thít
+</footer>
+
+</body>
+</html>
